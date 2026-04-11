@@ -1,10 +1,10 @@
 #include "SL_PumpDriver.h"
 
 #define pump_pin   3
-#define inflate_pin    A1
-#define deflate_pin A2
+#define inflate_pin    4
+#define deflate_pin 2
 
-#define PWM_Value 100
+#define PWM_Value 200
 
 SL_PumpDriver_PWM sldp(pump_pin, inflate_pin, deflate_pin);
 
