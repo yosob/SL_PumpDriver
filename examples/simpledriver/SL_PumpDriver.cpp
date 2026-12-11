@@ -1,6 +1,6 @@
 #include "Arduino.h"
 #include "SL_PumpDriver.h"
-SL_PumpDriver::SL_PumpDriver(uint8_t pump_pin, uint8_t inflate_valve_pin, uint8_t deflate_valve_pin, bool direction = NEW)
+SL_PumpDriver::SL_PumpDriver(uint8_t pump_pin, uint8_t inflate_valve_pin, uint8_t deflate_valve_pin, bool direction)
 {
     _pump_pin = pump_pin;
     _inflate_valve_pin = inflate_valve_pin;
@@ -58,7 +58,7 @@ void SL_PumpDriver::Idle()
     digitalWrite(_deflate_valve_pin, LOW);
 }
 
-SL_PumpDriver_PWM::SL_PumpDriver_PWM(uint8_t pwm_pump_pin, uint8_t inflate_valve_pin, uint8_t deflate_valve_pin, bool direction = NEW)
+SL_PumpDriver_PWM::SL_PumpDriver_PWM(uint8_t pwm_pump_pin, uint8_t inflate_valve_pin, uint8_t deflate_valve_pin, bool direction)
 {
     _pwm_pump_pin = pwm_pump_pin;
     _inflate_valve_pin = inflate_valve_pin;
